@@ -89,6 +89,7 @@ neogo__default_network_config:
         Echidna: 7300000
         Faun: 8800000
         Gorgon: 12020000
+        Huyao: 15990000
       MaxBlockSystemFee: 150000000000
 
   - enabled: "{{ neogo__network_type == 'fschain-mainnet' }}"
@@ -113,6 +114,7 @@ neogo__default_network_config:
         Echidna: 3519099
         Faun: 19725000
         Gorgon: 20700000
+        Huyao: 22570000
 
   - enabled: "{{ neogo__network_type == 'neo-testnet' }}"
     path: ProtocolConfiguration
@@ -154,6 +156,7 @@ neogo__default_network_config:
         Echidna: 5870000
         Faun: 12960000
         Gorgon: 17960000
+        Huyao: 21560000
       MaxBlockSize: 2097152
       MaxBlockSystemFee: 150000000000
       MaxTransactionsPerBlock: 5000
@@ -180,6 +183,7 @@ neogo__default_network_config:
         Echidna: 0
         Faun: 19340000
         Gorgon: 20200000
+        Huyao: 21430000
 
   - enabled: "{{ neogo__network_type == 'privnet' }}"
     options:
