@@ -114,7 +114,7 @@ neogo__default_network_config:
         Echidna: 3519099
         Faun: 19725000
         Gorgon: 20700000
-        Huyao: 22570000
+        Huyao: 21475000
 
   - enabled: "{{ neogo__network_type == 'neo-testnet' }}"
     path: ProtocolConfiguration
@@ -183,7 +183,7 @@ neogo__default_network_config:
         Echidna: 0
         Faun: 19340000
         Gorgon: 20200000
-        Huyao: 21430000
+        Huyao: 20900000
 
   - enabled: "{{ neogo__network_type == 'privnet' }}"
     options:
